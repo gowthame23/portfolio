@@ -77,12 +77,14 @@ h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.1;font-weight:800;letter-spa
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 .chips i{font-style:normal;font-size:.78rem;padding:4px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--border);color:var(--accent)}
 .link{color:var(--accent);font-weight:600;font-size:.9rem}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px}
 
 /* timeline */
 .timeline{border-left:2px solid var(--border);padding-left:28px;display:grid;gap:36px}
 .t-item{position:relative}
 .t-item::before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
 .t-item p{color:var(--muted);font-size:.95rem;max-width:760px}
+.t-item p+p{margin-top:8px}
 .t-item .sub{font-style:italic;margin:2px 0 8px}
 
 .contact{text-align:center}
