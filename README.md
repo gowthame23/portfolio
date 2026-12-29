@@ -11,9 +11,9 @@ Personal portfolio site: a single static page (HTML, CSS and a small script) wit
 
 | Project | Live | Source |
 |---|---|---|
-| CampusPulse | https://campuspulse-frontend-wlws.onrender.com (showcase: https://gowthame23.github.io/campus_pulse/) | https://github.com/gowthame23/campus_pulse |
-| EduAxis | https://edu-axis.vercel.app/ (API docs: https://eduaxis-backend.onrender.com/api-docs) | https://github.com/gowthame23/edu_axis |
-| Mend | Not deployed yet (runs locally) | https://github.com/gowthame23/medu |
+| CampusPulse | https://campuspulse-gowtham.vercel.app (showcase: https://gowthame23.github.io/campus_pulse/) | https://github.com/gowthame23/campus_pulse |
+| EduAxis | https://edu-axis-steel.vercel.app (API docs: https://eduaxis-api.onrender.com/api-docs/) | https://github.com/gowthame23/edu_axis |
+| Mend | https://mend-chi-sooty.vercel.app | https://github.com/gowthame23/medu |
 | IED-GCN and landslide analysis | No live app (analysis and research project) | https://github.com/gowthame23/IED-GCN |
 
 ## Run locally
