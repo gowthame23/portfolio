@@ -101,10 +101,11 @@
         <h3>Campus Pulse</h3>
         <p class="sub">A complaint system for colleges: students raise an issue, it reaches the right team, and late ones move up automatically.</p>
         <ul>
-          <li>Built a 6-role complaint platform (Student through Super Admin) with SLA escalation timers, WebSocket chat and notifications, append-only audit logs, and portable .db backups.</li>
-          <li>Supports PostgreSQL 16 (isolated schema per campus) or local SQLite from one SQL adapter, with hashed DB sessions and batched assignee queries (388 SQLite / 387 Postgres backend tests, 32 frontend tests).</li>
+          <li>Built a role-based complaint platform for colleges where students report campus issues to departments, coordinators assign staff, and admins track every complaint against a priority-based deadline.</li>
+          <li>Added automatic escalation of overdue complaints and live chat and notifications over WebSockets, so admins can track slow departments in real time.</li>
+          <li>Kept each college's data in its own PostgreSQL schema and tested every API route for cross-user access (388 tests).</li>
         </ul>
-        <div class="chips"><i>Python</i><i>FastAPI</i><i>React 19</i><i>Tailwind CSS</i><i>PostgreSQL</i><i>SQLite</i><i>WebSockets</i><i>Docker</i></div>
+        <div class="chips"><i>Python</i><i>FastAPI</i><i>React</i><i>Tailwind CSS</i><i>PostgreSQL</i><i>SQLite</i><i>WebSockets</i><i>Docker</i></div>
         <div class="links">
           <a class="link" href="https://campuspulse-gowtham.vercel.app" target="_blank" rel="noopener">Live demo <b>↗</b></a>
           <a class="link" href="https://gowthame23.github.io/campus_pulse/" target="_blank" rel="noopener">Showcase <b>↗</b></a>
@@ -123,10 +124,11 @@
         <h3>EduAxis</h3>
         <p class="sub">A school management app where students, teachers and admins each get their own workspace, with fees, classes and live updates.</p>
         <ul>
-          <li>Built a 4-role school workspace (Student, Teacher, Admin, Super Admin) with httpOnly cookie JWT auth, tokenVersion revocation, Socket.IO rooms, and test-mode Razorpay checkout.</li>
-          <li>Enforced server-side schoolId tenancy and upfront ID checks alongside batched class analytics, lazy-loaded portals, and opt-in Redis caching / Apache Solr search (142 backend and 9 frontend tests).</li>
+          <li>Developed a multi-tenant school management app where students, teachers and admins handle marks, attendance and fees, with each school's data kept separate.</li>
+          <li>Built the login and sign-up flow, a dashboard for each role and assignment submission, plus optional Redis caching and Solr search that fall back to MongoDB.</li>
+          <li>Found and fixed access-control gaps through security testing, such as students reading classmates' records and quiz answers (142 automated tests).</li>
         </ul>
-        <div class="chips"><i>React 18</i><i>Node.js</i><i>Express</i><i>MongoDB</i><i>Socket.IO</i><i>Redis</i><i>Solr</i><i>Tailwind CSS</i></div>
+        <div class="chips"><i>React</i><i>Redux</i><i>Node.js</i><i>Express</i><i>MongoDB</i><i>Redis</i><i>Apache Solr</i><i>Tailwind CSS</i></div>
         <div class="links">
           <a class="link" href="https://edu-axis-steel.vercel.app/" target="_blank" rel="noopener">Live demo <b>↗</b></a>
           <a class="link" href="https://eduaxis-api.onrender.com/api-docs/" target="_blank" rel="noopener">API docs <b>↗</b></a>
@@ -145,10 +147,11 @@
         <h3>Mend</h3>
         <p class="sub">A family bills app: everyone in the house shares bills, while personal loans stay private to each person.</p>
         <ul>
-          <li>Built a household finance app where families share bills while personal loans stay isolated per owner via database constraints and 404 access checks.</li>
-          <li>Added EMI/prepayment math, friend-loan late fees (charge or waive), fixed-point currency math, CSP nonces, rotating refresh cookies, and row-locked sandbox UPI checkouts (134 SQLite / 135 Postgres backend tests, Playwright E2E).</li>
+          <li>Built a full-stack household finance app where family members share bills while personal loans stay private, checked by the server on every request.</li>
+          <li>Added due-date and overdue tracking, loan EMI and prepayment savings, and friend loans with an optional late fee.</li>
+          <li>Designed a test-mode UPI payment flow that never charges a bill twice, even on repeated taps, and secured JWT logins so a reused stolen token signs the user out everywhere (134 automated tests).</li>
         </ul>
-        <div class="chips"><i>Next.js 16</i><i>TypeScript</i><i>FastAPI</i><i>SQLAlchemy</i><i>PostgreSQL</i><i>Alembic</i><i>Docker</i></div>
+        <div class="chips"><i>Next.js</i><i>TypeScript</i><i>FastAPI</i><i>SQLAlchemy</i><i>PostgreSQL</i><i>Alembic</i><i>Docker</i></div>
         <div class="links">
           <a class="link" href="https://mend-chi-sooty.vercel.app" target="_blank" rel="noopener">Live demo <b>↗</b></a>
           <a class="link" href="https://github.com/gowthame23/medu" target="_blank" rel="noopener">GitHub <b>↗</b></a>
@@ -169,8 +172,8 @@
         <h3>IED-GCN: Landslide Susceptibility Assessment</h3>
         <p class="sub">I rebuilt a published landslide risk-map model and tested whether my own version of it is really better.</p>
         <ul>
-          <li>Reimplemented Li et al.'s IED-GCN (IEEE TGRS, 2025) and a one-hot/logit variant in PyTorch, paired with a multi-seed statistical audit on a 16-factor Three Gorges raster.</li>
-          <li>Over 5 seeds under spatial block splits, the variants scored Kappa 0.978 ± 0.012 vs 0.969 ± 0.031 (paired t p = 0.41; TOST equivalence inconclusive at p = 0.24), while RF/LR spatial baselines reached AUC 0.999 / 0.995.</li>
+          <li>Reimplemented IED-GCN (IEEE TGRS 2025), a deep learning model for landslide risk maps, in PyTorch.</li>
+          <li>Evaluated it and my own variant on unseen map regions over 5 runs: kappa 0.978 vs 0.969, with a t-test (p = 0.41) showing the gap was not significant; simple baselines reached 0.92-0.94.</li>
         </ul>
         <div class="chips"><i>PyTorch</i><i>Graph Neural Networks</i><i>Statistical Testing</i></div>
         <div class="links">
