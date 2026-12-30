@@ -5,40 +5,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gowtham Ejjurothu | Portfolio</title>
 <meta name="description" content="Portfolio of Ejjurothu Gowtham, B.Tech CSE student at IIIT Sri City: full-stack web projects and research.">
+<meta name="theme-color" content="#07090f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23818cf8'/%3E%3Cstop offset='1' stop-color='%232dd4bf'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%2307090f'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='url(%23g)'%3EG%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__pf)document.documentElement.classList.remove('js')},4000);try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
+
+<div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><div class="grid"></div></div>
+<div class="spot" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
 
 <header class="nav">
   <a href="#home" class="logo">gowtham<span>.</span></a>
   <nav id="menu">
     <a href="#about">About</a>
-    <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
     <a href="#research">Research</a>
+    <a href="#skills">Skills</a>
     <a href="#leadership">Leadership</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="nav-actions">
-    <button id="theme" aria-label="Toggle theme">◐</button>
-    <button id="burger" aria-label="Menu">☰</button>
+    <button id="theme" aria-label="Switch light or dark theme"><span class="sun">☀</span><span class="moon">☾</span></button>
+    <button id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </div>
 </header>
 
 <main>
   <section id="home" class="hero">
-    <div class="hero-text reveal">
-      <p class="mono tag">Hi, I'm</p>
-      <h1>Ejjurothu <span class="grad">Gowtham</span></h1>
-      <p class="role">B.Tech CSE, IIIT Sri City</p>
-      <p class="lead">I build full-stack web platforms with real-time features, role-based access and tested backends, and I reimplement research papers in PyTorch.</p>
+    <div class="hero-text">
+      <p class="hello mono"><span class="wave">👋</span> Hi, I'm</p>
+      <h1 class="name"><span class="line"><span>Ejjurothu</span></span><span class="line"><span class="grad">Gowtham</span></span></h1>
+      <p class="role">I build <span class="rotator" data-words="full-stack web apps|tested backends|real-time features|research models in PyTorch">full-stack web apps</span><span class="caret" aria-hidden="true"></span></p>
+      <p class="lead">B.Tech CSE student at IIIT Sri City. I make web platforms with real-time features, role-based access and tested backends, and I rebuild research papers in PyTorch.</p>
       <div class="cta">
-        <a class="btn primary" href="#projects">View Projects</a>
-        <a class="btn" href="Ejjurothu_Gowtham_Resume.pdf" download>Download Resume</a>
-        <a class="btn ghost" href="#contact">Contact</a>
+        <a class="btn primary magnetic" href="#projects"><span>See my work</span> <b>→</b></a>
+        <a class="btn magnetic" href="Ejjurothu_Gowtham_Resume.pdf" download><span>Download resume</span></a>
       </div>
       <div class="socials">
         <a href="https://github.com/gowthame23" target="_blank" rel="noopener">GitHub</a>
@@ -46,119 +52,161 @@
         <a href="mailto:gowthamejjurothu@gmail.com">Email</a>
       </div>
     </div>
-    <div class="hero-photo reveal">
-      <div class="ring"><img src="photo.jpg" alt="Portrait of Ejjurothu Gowtham"></div>
+    <div class="hero-photo">
+      <div class="ring"><img src="photo.jpg" alt="Portrait of Ejjurothu Gowtham" width="340" height="340"></div>
+      <div class="badge b-a"><b>3</b> live web apps</div>
+      <div class="badge b-b"><b>Top 0.1%</b> Unstop 2025</div>
+      <div class="badge b-c"><b>IEEE</b> paper rebuilt</div>
     </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
   </section>
 
-  <section id="about" class="reveal">
-    <h2><span class="mono">01.</span> About</h2>
+  <div class="marquee" aria-label="Tools I use">
+    <div class="track">
+      <span>Python</span><span>FastAPI</span><span>React</span><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>MongoDB</span><span>WebSockets</span><span>Docker</span><span>PyTorch</span><span>Tailwind CSS</span><span>Redis</span><span>Git</span>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="head reveal"><p class="eyebrow mono">About</p><h2>A bit about me</h2></div>
     <div class="about-grid">
-      <div>
+      <div class="about-text reveal">
         <p>I'm a B.Tech student in Computer Science and Engineering at the Indian Institute of Information Technology, Sri City. I enjoy working across the stack, from FastAPI and Node backends to React frontends, and I'm equally drawn to deep learning research.</p>
         <p>Recently I rebuilt a published IEEE TGRS landslide-susceptibility model from scratch. Outside of code, I captain the college badminton team.</p>
       </div>
-      <div class="stats">
-        <div><b>10/10</b><span>SSC GPA</span></div>
-        <div><b>93.9%</b><span>Intermediate (MPC)</span></div>
-        <div><b>Top 0.1%</b><span>Unstop Talent Park 2025</span></div>
-        <div><b>0.978</b><span>Spatial Kappa, IED-GCN</span></div>
+      <div class="stats reveal">
+        <div class="glow-card"><b>10/10</b><span>SSC GPA</span></div>
+        <div class="glow-card"><b>93.9%</b><span>Intermediate (MPC)</span></div>
+        <div class="glow-card"><b>Top 0.1%</b><span>Unstop Talent Park 2025</span></div>
+        <div class="glow-card"><b>0.978</b><span>Spatial Kappa, IED-GCN</span></div>
       </div>
     </div>
     <div class="edu">
-      <div class="edu-item"><span class="date mono">Aug 2023 - Present</span><h3>IIIT Sri City</h3><p>B.Tech in Computer Science and Engineering</p></div>
-      <div class="edu-item"><span class="date mono">Jun 2021 - Jun 2023</span><h3>Narayana Junior College, Vellanki</h3><p>Intermediate (MPC), 93.9%</p></div>
-      <div class="edu-item"><span class="date mono">Jun 2016 - Apr 2021</span><h3>Viswabarthi High School, Gudivada</h3><p>SSC, Olympiad Batch, GPA 10/10</p></div>
+      <div class="edu-item glow-card reveal"><span class="date mono">Aug 2023 - Present</span><h3>IIIT Sri City</h3><p>B.Tech in Computer Science and Engineering</p></div>
+      <div class="edu-item glow-card reveal"><span class="date mono">Jun 2021 - Jun 2023</span><h3>Narayana Junior College, Vellanki</h3><p>Intermediate (MPC), 93.9%</p></div>
+      <div class="edu-item glow-card reveal"><span class="date mono">Jun 2016 - Apr 2021</span><h3>Viswabarthi High School, Gudivada</h3><p>SSC, Olympiad Batch, GPA 10/10</p></div>
     </div>
   </section>
 
-  <section id="skills" class="reveal">
-    <h2><span class="mono">02.</span> Skills</h2>
-    <div class="cards skills">
-      <div class="card"><h3>Languages</h3><div class="chips"><i>Python</i><i>JavaScript</i><i>TypeScript</i><i>Java</i><i>C</i><i>C++</i><i>SQL</i></div></div>
-      <div class="card"><h3>Web</h3><div class="chips"><i>React</i><i>Next.js</i><i>Node.js</i><i>Express.js</i><i>FastAPI</i><i>REST APIs</i><i>WebSockets</i><i>Socket.IO</i><i>Tailwind CSS</i></div></div>
-      <div class="card"><h3>Databases</h3><div class="chips"><i>PostgreSQL</i><i>MongoDB</i><i>SQLite</i><i>Redis</i><i>Apache Solr</i></div></div>
-      <div class="card"><h3>Tools &amp; Platforms</h3><div class="chips"><i>Git</i><i>GitHub</i><i>Docker</i><i>Linux</i><i>Postman</i><i>Render</i><i>Vercel</i></div></div>
-      <div class="card"><h3>Core CS</h3><div class="chips"><i>DSA</i><i>OOP</i><i>DBMS</i><i>Operating Systems</i><i>Computer Networks</i></div></div>
-      <div class="card"><h3>Soft Skills</h3><div class="chips"><i>Problem Solving</i><i>Communication</i><i>Leadership</i><i>Teamwork</i><i>Logical Reasoning</i></div></div>
-    </div>
-  </section>
+  <section id="projects">
+    <div class="head reveal"><p class="eyebrow mono">Projects</p><h2>Things I've built</h2></div>
 
-  <section id="projects" class="reveal">
-    <h2><span class="mono">03.</span> Projects</h2>
-    <div class="cards two">
-      <article class="card project">
+    <article class="project reveal" style="--tint:#0284c7">
+      <a class="shot" href="https://campuspulse-gowtham.vercel.app" target="_blank" rel="noopener" aria-label="Open Campus Pulse live demo">
+        <div class="bar"><i></i><i></i><i></i><span class="mono">campuspulse-gowtham.vercel.app</span></div>
+        <img src="img/campuspulse.webp" alt="Campus Pulse admin dashboard" loading="lazy" width="1200" height="750">
+      </a>
+      <div class="info">
+        <p class="kicker mono">01 · Web app</p>
         <h3>Campus Pulse</h3>
-        <p class="sub">Multi-tenant campus complaint system</p>
+        <p class="sub">A complaint system for colleges: students raise an issue, it reaches the right team, and late ones move up automatically.</p>
         <ul>
           <li>Built a 6-role complaint platform (Student through Super Admin) with SLA escalation timers, WebSocket chat and notifications, append-only audit logs, and portable .db backups.</li>
           <li>Supports PostgreSQL 16 (isolated schema per campus) or local SQLite from one SQL adapter, with hashed DB sessions and batched assignee queries (388 SQLite / 387 Postgres backend tests, 32 frontend tests).</li>
         </ul>
         <div class="chips"><i>Python</i><i>FastAPI</i><i>React 19</i><i>Tailwind CSS</i><i>PostgreSQL</i><i>SQLite</i><i>WebSockets</i><i>Docker</i></div>
         <div class="links">
-          <a class="link" href="https://campuspulse-gowtham.vercel.app" target="_blank" rel="noopener">Live demo →</a>
-          <a class="link" href="https://gowthame23.github.io/campus_pulse/" target="_blank" rel="noopener">Showcase →</a>
-          <a class="link" href="https://github.com/gowthame23/campus_pulse" target="_blank" rel="noopener">GitHub →</a>
+          <a class="link" href="https://campuspulse-gowtham.vercel.app" target="_blank" rel="noopener">Live demo <b>↗</b></a>
+          <a class="link" href="https://gowthame23.github.io/campus_pulse/" target="_blank" rel="noopener">Showcase <b>↗</b></a>
+          <a class="link" href="https://github.com/gowthame23/campus_pulse" target="_blank" rel="noopener">GitHub <b>↗</b></a>
         </div>
-      </article>
-      <article class="card project">
+      </div>
+    </article>
+
+    <article class="project flip reveal" style="--tint:#7c3aed">
+      <a class="shot" href="https://edu-axis-steel.vercel.app/" target="_blank" rel="noopener" aria-label="Open EduAxis live demo">
+        <div class="bar"><i></i><i></i><i></i><span class="mono">edu-axis-steel.vercel.app</span></div>
+        <img src="img/eduaxis.webp" alt="EduAxis administrator dashboard" loading="lazy" width="1200" height="750">
+      </a>
+      <div class="info">
+        <p class="kicker mono">02 · Web app</p>
         <h3>EduAxis</h3>
-        <p class="sub">Multi-tenant school management platform</p>
+        <p class="sub">A school management app where students, teachers and admins each get their own workspace, with fees, classes and live updates.</p>
         <ul>
           <li>Built a 4-role school workspace (Student, Teacher, Admin, Super Admin) with httpOnly cookie JWT auth, tokenVersion revocation, Socket.IO rooms, and test-mode Razorpay checkout.</li>
           <li>Enforced server-side schoolId tenancy and upfront ID checks alongside batched class analytics, lazy-loaded portals, and opt-in Redis caching / Apache Solr search (142 backend and 9 frontend tests).</li>
         </ul>
         <div class="chips"><i>React 18</i><i>Node.js</i><i>Express</i><i>MongoDB</i><i>Socket.IO</i><i>Redis</i><i>Solr</i><i>Tailwind CSS</i></div>
         <div class="links">
-          <a class="link" href="https://edu-axis-steel.vercel.app/" target="_blank" rel="noopener">Live demo →</a>
-          <a class="link" href="https://eduaxis-api.onrender.com/api-docs/" target="_blank" rel="noopener">API docs →</a>
-          <a class="link" href="https://github.com/gowthame23/edu_axis" target="_blank" rel="noopener">GitHub →</a>
+          <a class="link" href="https://edu-axis-steel.vercel.app/" target="_blank" rel="noopener">Live demo <b>↗</b></a>
+          <a class="link" href="https://eduaxis-api.onrender.com/api-docs/" target="_blank" rel="noopener">API docs <b>↗</b></a>
+          <a class="link" href="https://github.com/gowthame23/edu_axis" target="_blank" rel="noopener">GitHub <b>↗</b></a>
         </div>
-      </article>
-      <article class="card project">
+      </div>
+    </article>
+
+    <article class="project reveal" style="--tint:#10b981">
+      <a class="shot" href="https://mend-chi-sooty.vercel.app" target="_blank" rel="noopener" aria-label="Open Mend live demo">
+        <div class="bar"><i></i><i></i><i></i><span class="mono">mend-chi-sooty.vercel.app</span></div>
+        <img src="img/mend.webp" alt="Mend bills screen on a phone" loading="lazy" width="1200" height="750">
+      </a>
+      <div class="info">
+        <p class="kicker mono">03 · Web app</p>
         <h3>Mend</h3>
-        <p class="sub">Household bill tracker &amp; private loans ledger</p>
+        <p class="sub">A family bills app: everyone in the house shares bills, while personal loans stay private to each person.</p>
         <ul>
           <li>Built a household finance app where families share bills while personal loans stay isolated per owner via database constraints and 404 access checks.</li>
           <li>Added EMI/prepayment math, friend-loan late fees (charge or waive), fixed-point currency math, CSP nonces, rotating refresh cookies, and row-locked sandbox UPI checkouts (134 SQLite / 135 Postgres backend tests, Playwright E2E).</li>
         </ul>
         <div class="chips"><i>Next.js 16</i><i>TypeScript</i><i>FastAPI</i><i>SQLAlchemy</i><i>PostgreSQL</i><i>Alembic</i><i>Docker</i></div>
         <div class="links">
-          <a class="link" href="https://mend-chi-sooty.vercel.app" target="_blank" rel="noopener">Live demo →</a>
-          <a class="link" href="https://github.com/gowthame23/medu" target="_blank" rel="noopener">GitHub →</a>
+          <a class="link" href="https://mend-chi-sooty.vercel.app" target="_blank" rel="noopener">Live demo <b>↗</b></a>
+          <a class="link" href="https://github.com/gowthame23/medu" target="_blank" rel="noopener">GitHub <b>↗</b></a>
         </div>
-      </article>
-    </div>
-  </section>
-
-  <section id="research" class="reveal">
-    <h2><span class="mono">04.</span> Research</h2>
-    <div class="timeline">
-      <div class="t-item">
-        <span class="date mono">Jan 2026 - Apr 2026</span>
-        <h3>IED-GCN: Landslide Susceptibility Assessment</h3>
-        <p class="sub">Under Prof. Arun P.V., Dept. of CSE, IIIT Sri City</p>
-        <p>Reimplemented Li et al.'s IED-GCN (IEEE TGRS, 2025) and a one-hot/logit variant in PyTorch, paired with a multi-seed statistical audit on a 16-factor Three Gorges raster. Over 5 seeds under spatial block splits, the variants scored Kappa 0.978 ± 0.012 vs 0.969 ± 0.031 (paired t p = 0.41; TOST equivalence inconclusive at p = 0.24), while RF/LR spatial baselines reached AUC 0.999 / 0.995.</p>
-        <div class="chips"><i>PyTorch</i><i>Graph Neural Networks</i><i>Statistical Testing</i></div>
-        <a class="link" href="https://github.com/gowthame23/IED-GCN" target="_blank" rel="noopener">GitHub →</a>
       </div>
+    </article>
+  </section>
+
+  <section id="research">
+    <div class="head reveal"><p class="eyebrow mono">Research</p><h2>Research work</h2></div>
+    <article class="project flip reveal" style="--tint:#f97316">
+      <a class="shot" href="https://ied-gcn-gowtham.streamlit.app" target="_blank" rel="noopener" aria-label="Open the IED-GCN research website">
+        <div class="bar"><i></i><i></i><i></i><span class="mono">ied-gcn-gowtham.streamlit.app</span></div>
+        <img src="img/iedgcn.webp" alt="Landslide risk map of the Three Gorges area, green for low risk and red for high risk" loading="lazy" width="1200" height="750">
+      </a>
+      <div class="info">
+        <p class="kicker mono">Jan 2026 - Apr 2026 · Under Prof. Arun P.V., IIIT Sri City</p>
+        <h3>IED-GCN: Landslide Susceptibility Assessment</h3>
+        <p class="sub">I rebuilt a published landslide risk-map model and tested whether my own version of it is really better.</p>
+        <ul>
+          <li>Reimplemented Li et al.'s IED-GCN (IEEE TGRS, 2025) and a one-hot/logit variant in PyTorch, paired with a multi-seed statistical audit on a 16-factor Three Gorges raster.</li>
+          <li>Over 5 seeds under spatial block splits, the variants scored Kappa 0.978 ± 0.012 vs 0.969 ± 0.031 (paired t p = 0.41; TOST equivalence inconclusive at p = 0.24), while RF/LR spatial baselines reached AUC 0.999 / 0.995.</li>
+        </ul>
+        <div class="chips"><i>PyTorch</i><i>Graph Neural Networks</i><i>Statistical Testing</i></div>
+        <div class="links">
+          <a class="link" href="https://ied-gcn-gowtham.streamlit.app" target="_blank" rel="noopener">Live site <b>↗</b></a>
+          <a class="link" href="https://github.com/gowthame23/IED-GCN" target="_blank" rel="noopener">GitHub <b>↗</b></a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="skills">
+    <div class="head reveal"><p class="eyebrow mono">Skills</p><h2>What I work with</h2></div>
+    <div class="cards skills">
+      <div class="card glow-card reveal"><span class="ico">⌘</span><h3>Languages</h3><div class="chips"><i>Python</i><i>JavaScript</i><i>TypeScript</i><i>Java</i><i>C</i><i>C++</i><i>SQL</i></div></div>
+      <div class="card glow-card reveal"><span class="ico">◧</span><h3>Web</h3><div class="chips"><i>React</i><i>Next.js</i><i>Node.js</i><i>Express.js</i><i>FastAPI</i><i>REST APIs</i><i>WebSockets</i><i>Socket.IO</i><i>Tailwind CSS</i></div></div>
+      <div class="card glow-card reveal"><span class="ico">⛁</span><h3>Databases</h3><div class="chips"><i>PostgreSQL</i><i>MongoDB</i><i>SQLite</i><i>Redis</i><i>Apache Solr</i></div></div>
+      <div class="card glow-card reveal"><span class="ico">⚙</span><h3>Tools &amp; Platforms</h3><div class="chips"><i>Git</i><i>GitHub</i><i>Docker</i><i>Linux</i><i>Postman</i><i>Render</i><i>Vercel</i></div></div>
+      <div class="card glow-card reveal"><span class="ico">◈</span><h3>Core CS</h3><div class="chips"><i>DSA</i><i>OOP</i><i>DBMS</i><i>Operating Systems</i><i>Computer Networks</i></div></div>
+      <div class="card glow-card reveal"><span class="ico">✦</span><h3>Soft Skills</h3><div class="chips"><i>Problem Solving</i><i>Communication</i><i>Leadership</i><i>Teamwork</i><i>Logical Reasoning</i></div></div>
     </div>
   </section>
 
-  <section id="leadership" class="reveal">
-    <h2><span class="mono">05.</span> Leadership &amp; Achievements</h2>
+  <section id="leadership">
+    <div class="head reveal"><p class="eyebrow mono">Leadership</p><h2>Leadership &amp; achievements</h2></div>
     <div class="cards two">
-      <div class="card">
+      <div class="card glow-card reveal">
         <h3>Positions of Responsibility</h3>
-        <ul class="plain">
+        <ul class="tl">
           <li><b>Badminton Captain, IIIT Sri City</b> <span class="date mono">Aug 2025 - Present</span><br>Led the team: training sessions, selection and match strategy for tournaments.</li>
           <li><b>NSS Volunteer</b> <span class="date mono">Nov 2023 - May 2026</span><br>Social outreach and community service initiatives.</li>
           <li><b>Stalls Team, Abhisarga 2024</b> <span class="date mono">Feb - Apr 2024</span><br>Coordinated vendors and managed stall logistics at the annual college fest.</li>
         </ul>
       </div>
-      <div class="card">
+      <div class="card glow-card reveal">
         <h3>Achievements &amp; Certifications</h3>
-        <ul class="plain">
+        <ul class="tl">
           <li>Qualified for Round 2 of Unstop Talent Park 2025 (Top 0.1% among 370,000+ participants).</li>
           <li>Represented IIIT Sri City in inter-college badminton tournaments.</li>
           <li>Completed Python Skill Up certification by GeeksforGeeks (Nation Skill Up).</li>
@@ -167,20 +215,24 @@
     </div>
   </section>
 
-  <section id="contact" class="reveal contact">
-    <h2><span class="mono">06.</span> Get in touch</h2>
-    <p class="lead">I'm open to internships, research collaborations and interesting projects. My inbox is always open.</p>
-    <a class="btn primary big" href="mailto:gowthamejjurothu@gmail.com">gowthamejjurothu@gmail.com</a>
-    <div class="socials center">
-      <a href="tel:+917993575379">+91 7993575379</a>
-      <a href="https://github.com/gowthame23" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://linkedin.com/in/gowtham-ejjurothu" target="_blank" rel="noopener">LinkedIn</a>
+  <section id="contact" class="contact">
+    <div class="contact-box reveal">
+      <p class="eyebrow mono">Contact</p>
+      <h2>Let's work together</h2>
+      <p class="lead">I'm open to internships, research collaborations and interesting projects.</p>
+      <a class="btn primary big magnetic" href="mailto:gowthamejjurothu@gmail.com"><span>gowthamejjurothu@gmail.com</span></a>
+      <div class="socials center">
+        <a href="tel:+917993575379">+91 7993575379</a>
+        <a href="https://github.com/gowthame23" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/gowtham-ejjurothu" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <p class="loc">Andhra Pradesh, India</p>
     </div>
-    <p class="loc">Andhra Pradesh, India</p>
   </section>
 </main>
 
 <footer>© <span id="year"></span> Ejjurothu Gowtham</footer>
+<button class="to-top" aria-label="Back to top">↑</button>
 
 <script src="script.js"></script>
 </body>

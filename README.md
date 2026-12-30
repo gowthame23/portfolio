@@ -14,8 +14,8 @@ Personal portfolio site: a single static page (HTML, CSS and a small script) wit
 | CampusPulse | https://campuspulse-gowtham.vercel.app (showcase: https://gowthame23.github.io/campus_pulse/) | https://github.com/gowthame23/campus_pulse |
 | EduAxis | https://edu-axis-steel.vercel.app (API docs: https://eduaxis-api.onrender.com/api-docs/) | https://github.com/gowthame23/edu_axis |
 | Mend | https://mend-chi-sooty.vercel.app | https://github.com/gowthame23/medu |
-| IED-GCN research | No live app (research project) | https://github.com/gowthame23/IED-GCN |
-| Landslide analysis | https://gowthame23.github.io/data_1/dashboards/landslide/ | https://github.com/gowthame23/landslide-analysis |
+| IED-GCN research | https://ied-gcn-gowtham.streamlit.app | https://github.com/gowthame23/IED-GCN |
+| Landslide analysis | https://landslide-analysis-gowtham.streamlit.app (dashboard: https://gowthame23.github.io/data_1/dashboards/landslide/) | https://github.com/gowthame23/landslide-analysis |
 
 ## Run locally
 
@@ -28,6 +28,7 @@ python -m http.server 8080
 ## Files
 
 - `index.html`: the page
-- `style.css`: styles, including the light and dark theme
-- `script.js`: theme toggle, mobile menu and scroll reveal
+- `style.css`: styles: dark and light theme, moving background glow, scroll and hover animations (all switched off when the visitor's device asks for reduced motion)
+- `script.js`: theme switch, mobile menu, typed words in the header, scroll reveal, count-up numbers and mouse effects. The page still shows everything if this file fails to load
+- `img/`: project pictures made from each app's own screenshots (`docs/screenshots` in each repo) and, for IED-GCN, from its saved risk map
 - `photo.jpg`, `Ejjurothu_Gowtham_Resume.pdf`: profile photo and downloadable resume (built from `final/resumes/resume_software.html`)
