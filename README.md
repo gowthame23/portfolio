@@ -31,4 +31,4 @@ python -m http.server 8080
 - `style.css`: styles: dark and light theme, moving background glow, scroll and hover animations (all switched off when the visitor's device asks for reduced motion)
 - `script.js`: theme switch, mobile menu, typed words in the header, scroll reveal, count-up numbers and mouse effects. The page still shows everything if this file fails to load
 - `img/`: project pictures made from each app's own screenshots (`docs/screenshots` in each repo) and, for IED-GCN, from its saved risk map
-- `photo.jpg`, `Ejjurothu_Gowtham_Resume.pdf`: profile photo and downloadable resume (built from `final/resumes/resume_software.html`)
+- `photo.jpg`: profile photo
