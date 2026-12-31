@@ -38,7 +38,7 @@
 <main>
   <section id="home" class="hero">
     <div class="hero-text">
-      <p class="hello mono"><span class="wave">👋</span> Hi, I'm</p>
+      <p class="hello mono">Hi, I'm</p>
       <h1 class="name"><span class="line"><span>Ejjurothu</span></span><span class="line"><span class="grad">Gowtham</span></span></h1>
       <p class="role">I build <span class="rotator" data-words="full-stack web apps|tested backends|real-time features|research models in PyTorch">full-stack web apps</span><span class="caret" aria-hidden="true"></span></p>
       <p class="lead">B.Tech CSE student at IIIT Sri City. I make web platforms with real-time features, role-based access and tested backends, and I rebuild research papers in PyTorch.</p>
@@ -91,16 +91,16 @@
     <div class="head reveal"><p class="eyebrow mono">Projects</p><h2>Things I've built</h2></div>
 
     <article class="project reveal" style="--tint:#0284c7">
-      <a class="shot" href="https://campuspulse-gowtham.vercel.app" target="_blank" rel="noopener" aria-label="Open Campus Pulse live demo">
+      <a class="shot" href="https://campuspulse-gowtham.vercel.app" target="_blank" rel="noopener" aria-label="Open CampusPulse live demo">
         <div class="bar"><i></i><i></i><i></i><span class="mono">campuspulse-gowtham.vercel.app</span></div>
-        <img src="img/campuspulse.webp" alt="Campus Pulse admin dashboard" loading="lazy" width="1200" height="750">
+        <img src="img/campuspulse.webp" alt="CampusPulse admin dashboard" loading="lazy" width="1200" height="750">
       </a>
       <div class="info">
         <p class="kicker mono">01 · Web app</p>
-        <h3>Campus Pulse</h3>
+        <h3>CampusPulse</h3>
         <p class="sub">A complaint system for colleges: students raise an issue, it reaches the right team, and late ones move up automatically.</p>
         <ul>
-          <li>Built a role-based complaint platform for colleges where students report campus issues to departments, coordinators assign staff, and admins track every complaint against a priority-based deadline.</li>
+          <li>Built a role-based complaint platform for colleges with 6 user roles: students report campus issues to departments, coordinators assign staff, and admins track every complaint against a priority-based deadline.</li>
           <li>Added automatic escalation of overdue complaints and live chat and notifications over WebSockets, so admins can track slow departments in real time.</li>
           <li>Kept each college's data in its own PostgreSQL schema and tested every API route for cross-user access (388 tests).</li>
         </ul>
@@ -110,6 +110,7 @@
           <a class="link" href="https://gowthame23.github.io/campus_pulse/" target="_blank" rel="noopener">Showcase <b>↗</b></a>
           <a class="link" href="https://github.com/gowthame23/campus_pulse" target="_blank" rel="noopener">GitHub <b>↗</b></a>
         </div>
+        <p class="demo">Demo: on the login page, pick any of the 5 demo roles (student, coordinator, warden, manager, admin) to sign in.</p>
       </div>
     </article>
 
@@ -133,6 +134,7 @@
           <a class="link" href="https://eduaxis-api.onrender.com/api-docs/" target="_blank" rel="noopener">API docs <b>↗</b></a>
           <a class="link" href="https://github.com/gowthame23/edu_axis" target="_blank" rel="noopener">GitHub <b>↗</b></a>
         </div>
+        <p class="demo">Demo: on the login page, click Student, Teacher or Admin, then Sign In.</p>
       </div>
     </article>
 
@@ -155,8 +157,10 @@
           <a class="link" href="https://mend-chi-sooty.vercel.app" target="_blank" rel="noopener">Live demo <b>↗</b></a>
           <a class="link" href="https://github.com/gowthame23/medu" target="_blank" rel="noopener">GitHub <b>↗</b></a>
         </div>
+        <p class="demo">Demo: on the login page, click &ldquo;Use demo account&rdquo;. Payments are test mode only.</p>
       </div>
     </article>
+    <p class="demo reveal">The apps run on free servers that sleep when nobody uses them, so the first load can take about a minute.</p>
   </section>
 
   <section id="research">

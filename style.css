@@ -1,14 +1,14 @@
 /* ---------- theme ---------- */
 :root{
   --bg:#07090f; --bg2:#0d111b; --card:rgba(255,255,255,.035); --card-solid:#10141f; --text:#e8ebf3; --muted:#98a2b8;
-  --accent:#818cf8; --accent2:#2dd4bf; --accent3:#f472b6; --border:rgba(255,255,255,.08); --glow:rgba(129,140,248,.35);
-  --blob1:#4f46e5; --blob2:#0d9488; --blob3:#db2777; --blob-op:.45;
+  --accent:#60a5fa; --accent2:#60a5fa; --accent3:#60a5fa; --border:rgba(255,255,255,.08); --glow:rgba(96,165,250,.16);
+  --blob1:#1e3a8a; --blob2:#1e3a8a; --blob3:#1e3a8a; --blob-op:.22; --btn:#2563eb;
   --head:"Space Grotesk",Inter,system-ui,sans-serif;
 }
 :root[data-theme="light"]{
   --bg:#f6f7fb; --bg2:#eceff7; --card:rgba(255,255,255,.75); --card-solid:#ffffff; --text:#121624; --muted:#555f75;
-  --accent:#4f46e5; --accent2:#0d9488; --accent3:#db2777; --border:rgba(15,23,42,.1); --glow:rgba(79,70,229,.25);
-  --blob1:#a5b4fc; --blob2:#5eead4; --blob3:#f9a8d4; --blob-op:.55;
+  --accent:#2563eb; --accent2:#2563eb; --accent3:#2563eb; --border:rgba(15,23,42,.1); --glow:rgba(37,99,235,.14);
+  --blob1:#bfdbfe; --blob2:#bfdbfe; --blob3:#bfdbfe; --blob-op:.3; --btn:#2563eb;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -274,3 +274,17 @@ footer{position:relative;z-index:1;text-align:center;padding:30px;color:var(--mu
   .js .head.reveal h2{clip-path:none!important}
   .spot{display:none}
 }
+
+/* ---------- calm, professional colours: one accent, no rainbow ---------- */
+.grad{background:none;color:var(--accent);-webkit-text-fill-color:currentColor;animation:none}
+.btn.primary{background:var(--btn);color:#fff}
+.progress{background:var(--accent)}
+.ring::before{background:var(--accent);animation:none;opacity:.85}
+.ring::after{background:var(--accent);animation:none;opacity:.12}
+.project{--tint:var(--accent)!important}
+.kicker{filter:none}
+.bar i,.bar i:nth-child(2),.bar i:nth-child(3){background:color-mix(in srgb,var(--muted) 45%,transparent)}
+.stats b{background:none;color:var(--text);-webkit-text-fill-color:currentColor}
+.contact-box::before{background:conic-gradient(from var(--a,0deg),transparent 75%,var(--accent),transparent)}
+.spot{opacity:.25}
+.demo{margin-top:14px;font-size:.86rem;color:var(--muted);padding:10px 14px;border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;background:var(--card)}
